@@ -1,0 +1,15 @@
+.service-media {
+  width: 100%;
+  height: auto;
+  overflow: visible; /* remove clipping */
+  border-radius: 0;  /* remove card/rounded effect */
+  box-shadow: none;  /* remove shadow if applied */
+}
+
+.service-image {
+  width: 100%;
+  height: auto;
+  object-fit: contain; /* ensures full image shows without cutting */
+  border-radius: 0;
+  display: block;
+}

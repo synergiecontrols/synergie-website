@@ -1,0 +1,4 @@
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.hero .placeholder-image { display:flex; align-items:center; justify-content:center; color:#6c757d; }

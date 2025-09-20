@@ -1,0 +1,111 @@
+/* VisionMission.css */
+
+/* main colors */
+:root {
+  --orange: #ff6a00;
+  --dark-blue: #0d3b66;
+  --muted: #6c757d;
+}
+
+/* overall spacing */
+.vision-mission {
+  background: #fff; /* or change to a slight tint if you want */
+}
+
+/* heading with orange vertical bar on left */
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  color: var(--dark-blue);
+  font-size: 1.15rem;
+}
+
+/* small orange vertical bar */
+.section-heading .bar {
+  width: 36px;
+  height: 4px;
+  background: var(--orange);
+  display: inline-block;
+  border-radius: 2px;
+  transform: translateY(-2px);
+}
+/* Core Values cards */
+.core-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fff;
+  padding: 14px 16px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(15,30,50,0.04);
+}
+
+/* Letter box */
+.core-letter {
+  background: var(--orange, #ff6a00);
+  color: #fff;
+  font-weight: 800;
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+  text-align: center;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+/* Inline title + description */
+.core-inline {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.core-title {
+  font-weight: 700;
+  color: var(--dark-blue, #0d3b66);
+}
+.core-desc {
+  margin-left: 4px;
+  color: #6c757d;
+  font-size: 0.92rem;
+}
+
+/* Enquire button */
+.enquire-btn {
+  background: var(--orange);
+  border: 0;
+  color: #fff;
+  padding: 0.6rem 1.1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(255,106,0,0.15);
+}
+.enquire-btn:hover {
+  background: #ff7f2b;
+  color: #fff;
+}
+
+/* right image wrap style to feel continuous */
+.image-wrap {
+  overflow: hidden;
+  height: 100%;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, rgba(13,59,102,0.03), rgba(13,59,102,0.02));
+  padding: 12px;
+}
+
+/* responsive: two-column core values on larger screens */
+@media (min-width: 768px) {
+  .core-values {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* spacing tweak for small screens */
+@media (max-width: 767px) {
+  .section-heading { font-size: 1rem; }
+  .core-letter { width: 40px; height: 40px; line-height: 40px; }
+}

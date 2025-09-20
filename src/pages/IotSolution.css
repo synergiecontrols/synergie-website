@@ -1,0 +1,109 @@
+/* IotSolution.css */
+.iot-page {
+  background: #fff;
+  color: #0d2743;
+}
+
+/* Title */
+.iot-title {
+  color: #0d3b66;
+  font-weight: 700;
+}
+
+/* gallery */
+.iot-gallery {
+  gap: 12px;
+}
+/* First photo (small, centered) */
+.iot-photo-small {
+  max-width: 320px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(2, 18, 50, 0.08);
+}
+
+/* Second photo (large, main hero image) */
+.iot-photo-large {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(2, 18, 50, 0.1);
+  transition: transform 220ms ease;
+}
+
+.iot-photo-large:hover {
+  transform: scale(1.02);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .iot-photo-large {
+    height: 240px;
+  }
+  .iot-photo-small {
+    max-width: 220px;
+  }
+}
+
+
+/* product box */
+.product-box {
+  background: linear-gradient(180deg, #fbfdff, #f4f9ff);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(2,18,50,0.04);
+}
+
+/* features */
+.feature-list {
+  padding-left: 1.1rem;
+  margin-bottom: 0;
+}
+.feature-list li {
+  margin-bottom: 6px;
+}
+
+/* telegram note */
+.telegram-note { color: #555; font-size: 0.95rem; }
+
+/* KPI strip */
+.kpi-row { margin-bottom: 24px; }
+.kpi-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: 0 8px 22px rgba(2,18,50,0.04);
+}
+.kpi-number {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0d3b66;
+}
+.kpi-label {
+  color: #6c757d;
+}
+
+/* sections */
+.section-sub {
+  color: #0d3b66;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* CTA strip */
+.cta-strip {
+  background: linear-gradient(90deg, rgba(230,244,255,1), rgba(249,251,255,1));
+  margin-top: 28px;
+  box-shadow: 0 8px 26px rgba(2,18,50,0.03);
+}
+
+/* responsive tweaks */
+@media (max-width: 991px) {
+  .iot-photo { max-width: 100%; height: 220px; }
+  .kpi-card { margin-bottom: 12px; }
+}
+@media (max-width: 576px) {
+  .iot-photo { height: 180px; }
+  .kpi-number { font-size: 1.25rem; }
+}

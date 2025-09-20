@@ -1,0 +1,39 @@
+.footer {
+  background: #082d5e; /* black background */
+  color: #ccc; /* light gray text */
+  padding: 40px 0;
+}
+
+.footer-heading {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  border-left: 4px solid orange;
+  padding-left: 10px;
+}
+
+.footer p {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+}
+
+.footer a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: orange;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
